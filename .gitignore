@@ -1,0 +1,19 @@
+# Arquivos e Pastas a serem ignorados
+
+# Modelos treinados grandes
+models/*.h5
+models/*.pkl
+
+# Dados sensíveis ou muito grandes
+data/raw/
+data/processed/
+
+# Arquivos de ambiente e logs
+.env
+__pycache__/
+*.log
+
+# Pastas e arquivos de IDEs/Jupyter (Windows/Python)
+.ipynb_checkpoints
+.vscode/
+Thumbs.db
